@@ -1,0 +1,8 @@
+body{
+  color:darkslategray;
+}
+body {
+  background-image: url("../images/fona.jfif");
+  background-size: cover;        
+  background-position: center;  
+}

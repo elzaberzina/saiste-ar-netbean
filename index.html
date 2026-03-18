@@ -5,6 +5,7 @@ Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this
 -->
 <html>
       <head>
+          <link rel="stylesheet" href="css/mansStils.css">
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Karma">
 <style>
@@ -18,45 +19,70 @@ body,h1,h2,h3,h4,h5,h6 {font-family: "Karma", sans-serif}
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
     </head>
     <body>
-        <!-- Sidebar (hidden by default) -->
+       <!-- Sidebar (hidden by default) -->
 <nav class="w3-sidebar w3-bar-block w3-card w3-top w3-xlarge w3-animate-left" style="display:none;z-index:2;width:40%;min-width:300px" id="mySidebar">
   <a href="javascript:void(0)" onclick="w3_close()"
-  class="w3-bar-item w3-button">Close Menu</a>
-  <a href="Rastgrafika" onclick="w3_close()" class="w3-bar-item w3-button">Rastgrafika</a>
-  <a href="#about" onclick="w3_close()" class="w3-bar-item w3-button">About</a>
+  class="w3-bar-item w3-button">Aizvērt</a>
+  <a href="#Rastgrafika" onclick="w3_close()" class="w3-bar-item w3-button">Rastgrafika</a>
+  <a href="#Vektorgrafika" onclick="w3_close()" class="w3-bar-item w3-button">Vektorgrafika</a>
+  <a href="#Word" onclick="w3_close()" class="w3-bar-item w3-button">Word</a>
+  <a href="#Excel" onclick="w3_close()" class="w3-bar-item w3-button">Excel</a>
+  <a href="Otrais.html" class="w3-bar-item w3-button"> Papildus info </a>
+  <a href="forma.html" class="w3-bar-item w3-button">Forma</a>
+  <a href="dzerdaudz.html" class="w3-bar-item w3-button">Dzer daudz</a>
+  <a href="dzer.html" class="w3-bar-item w3-button">Dzer</a>
+  
 </nav>
 
 <!-- Top menu -->
-<nav class="w3-sidebar w3-bar-block w3-card w3-top w3-xlarge w3-animate-left" style="z-index:2;width:40%;min-width:300px" id="mySidebar">
-  <a href="javascript:void(0)" onclick="w3_close()"
-  class="w3-bar-item w3-button">Close Menu</a>
-  <a href="Rastgrafika" onclick="w3_close()" class="w3-bar-item w3-button">Food</a>
-  <a href="#about" onclick="w3_close()" class="w3-bar-item w3-button">About</a>
-</nav>
-  
-        
-        <h1>Ko es iemācijos 10.klases datorikas stundās?</h1>
-           Attēlu apstrādes elementus kā:
-           <div> Rastgrafika(GIMP)
-             <a href="index.html">gif
-                <img src="images/datorssistema.gif" alt="informatīvā bilde">
-             </a>
-           <div id="Rastgrafika"> <div/>
-               Vektorgrafika (inkscape)
-                  <a href="index.html">logo
-                      <img src="images/glass_grid_logo_Elza_10.f.svg" style="width: 300px; height: 390px" alt="logo">
-               </a>
-                  <a href="index.html">logo
-                <img src="images/logo_kuk.png" style="width: 300px; height: 280px" alt="logo kūk">
-               </a>
-                 Video
-                  <iframe src="https://eduriga-my.sharepoint.com/personal/eberzina42_edu_riga_lv/_layouts/15/embed.aspx?UniqueId=73368ef3-4595-435a-91f1-5f5ded2e418e&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create" width="640" height="360" frameborder="0" scrolling="no" allowfullscreen title="reklamas_veidosana_Elza_Berzina_10.F - Made with Clipchamp.mp4"></iframe>
-            Tekstapstrādi ar līdzekļiem kā Word
-             <a href="index.html">gif
-                <img src="images/vienkarso.PNG" style="width: 300px; height: 280px" alt=" word informatīvā bilde">
-               </a>
-            <nav class="w3-sidebar w3-bar-block w3-card w3-top w3-xlarge w3-animate-left" style="display:none;z-index:2;width:40%;min-width:300px" id="mySidebar">
- <script>
+<div class="w3-top">
+  <div class="w3-white w3-xlarge" style="max-width:1200px;margin:auto">
+    <div class="w3-button w3-padding-16 w3-left" onclick="w3_open()">☰</div>
+    <div class="w3-center w3-padding-16"><h1>Mans datorikas portfolio</h1></div>
+  </div>
+</div> 
+<div class="w3-main w3-content w3-padding" style="max-width:1200px;margin-top:100px">
+
+<h1>Ko es iemācijos 10.klases datorikas stundās?</h1>
+<h2>Attēlu apstrādes elementus kā:</h2>
+ <!-- First Photo Grid-->
+  <div class="w3-row-padding w3-padding-16 w3-center" id="Rastgrafika">
+      <img src="images/datorssistema.gif" alt="Informatīvā bilde" style="width:300px; height300px: ">
+      <h3>Rastgrafika(GIMP,Gif)</h3>
+    </div>
+      
+  <div class="w3-row-padding w3-padding-16 w3-center" id="Vektorgrafika">
+      <img src="images/glass_grid_logo_Elza_10.f.svg" alt="logo" style="width:80%">
+      <h3>Vektorgrafika, logo</h3>
+      </div>
+      
+ <div class="w3-row-padding w3-padding-16 w3-center" id="Vektorgrafika">
+      <img src="images/logo_kuk.png" alt="logo" style="width: 400px; height: 380px">
+      <h3>Vektorgrafika (inkscape)</h3>
+      <p>manis veidotais 3D gabaliņš no visa kuba</p>
+    </div>
+ 
+ <div class="w3-row-padding w3-padding-16 w3-center" id="Vektorgrafika">
+   <iframe src="https://eduriga-my.sharepoint.com/personal/eberzina42_edu_riga_lv/_layouts/15/embed.aspx?UniqueId=73368ef3-4595-435a-91f1-5f5ded2e418e&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create" width="640" height="360" frameborder="0" scrolling="no" allowfullscreen title="reklamas_veidosana_Elza_Berzina_10.F - Made with Clipchamp.mp4"></iframe>
+      <h3>Video, par 3D kuba veidošanu</h3>
+    </div>
+ 
+    <h2>Tekstapstrādi ar līdzekļiem kā:</h2> 
+    
+    <div class="w3-row-padding w3-padding-16 w3-center" id="Word">
+      <img src="images/vienkarso.PNG" alt="word informatīvā bilde" style="width: 400px; height: 380px">
+      <h3>Word</h3>
+      <a href="images/Vienkāršo doto izteiksmi.dotx" download> Šeit varat atvērt darba piemēru!</a>
+    </div>
+    
+     <div class="w3-row-padding w3-padding-16 w3-center" id="Excel">
+      <img src="images/excel.PNG" alt="excel informatīvā bilde" style="width: 400px; height: 380px">
+      <h3>Excel</h3>
+      <a href="images/aprēķini_izpilditi.xlsx" download> Šeit varat atvērt darba piemēru!</a>
+    </div>
+           
+            </body>
+<script>
 // Script to open and close sidebar
 function w3_open() {
   document.getElementById("mySidebar").style.display = "block";
@@ -66,6 +92,4 @@ function w3_close() {
   document.getElementById("mySidebar").style.display = "none";
 }
 </script>
-
-            </body>
 </html>
