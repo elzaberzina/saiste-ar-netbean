@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>baiti</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+    <script>
+        function maksa() {
+	let dz = document.getElementsByTagName('tas');
+    for(i = 0; i < dz.length-1; i++) {
+       if(dz[i].checked) sum+=Number(dz[i].value);
+    }
+    document.getElementById("atbilde").innerHTML=dz[i].value;
+ }   
+
+    </script>
+    <form>
+        <p>Aprēķini cik daudz informācijas var lejuplādēt<br><input name="sekundes"> sekundēs, ja interneta ātrums ir 25 Mbps.</p>
+        <p> Atbilde</p>
+    </form>
+    <form>
+        <Input id="at" name="sk1"><!-- comment -->
+        <input type="radio" id="KiB" name="tas" onclick="maksa()" value="3052"> 
+        <label for="KiB">KiB</label><!-- comment -->
+        <input type="radio" id="KB" name="tas" onclick="maksa()" value="3125">
+        <label for="KB">KB</label>
+    </form>
+    </body>
+</html>
